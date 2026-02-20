@@ -1,0 +1,96 @@
+body {
+    font-family: 'Courier New', monospace;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f0f0f0;
+    color: #333;
+}
+
+header {
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.board-list {
+    list-style: none;
+    padding: 0;
+}
+.board-list li {
+    background: #fff;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.thread, .post {
+    background: #fff;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+form {
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+button {
+    background: #0066cc;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+button:hover {
+    background: #0052a3;
+}
+.version {
+    font-size: 0.7rem;
+    color: #666;
+    display: block;
+    margin-top: -5px;
+    margin-bottom: 5px;
+}
+
+.avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.post-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 5px;
+}
+.user-info {
+    float: right;
+    font-size: 0.9rem;
+}
+.user-info a {
+    margin-left: 10px;
+}
